@@ -4,13 +4,13 @@
 << /Type /Catalog /Pages 2 0 R /Lang (fr-FR) >>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [3 0 R 5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R] /Count 10 >>
+<< /Type /Pages /Kids [3 0 R 5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R] /Count 12 >>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 23 0 R /F2 24 0 R /F3 25 0 R >> >> /Contents 4 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 27 0 R /F2 28 0 R /F3 29 0 R >> >> /Contents 4 0 R >>
 endobj
 4 0 obj
-<< /Length 6903 >>
+<< /Length 7649 >>
 stream
 0.165 0.616 0.561 rg BT /F2 9.00 Tf 1 0 0 1 42.00 807.89 Tm (LE JOURNAL DE BORD) Tj ET
 0.086 0.196 0.310 rg BT /F2 25.00 Tf 1 0 0 1 42.00 759.89 Tm (MON PETIT GUIDE) Tj ET
@@ -76,15 +76,25 @@ q 0.843 0.871 0.910 RG 0.50 w 42.00 234.89 511.00 35.00 re S Q
 0.122 0.435 0.545 rg BT /F2 10.00 Tf 1 0 0 1 54.00 246.89 Tm (9) Tj ET
 0.086 0.196 0.310 rg BT /F1 10.00 Tf 1 0 0 1 82.00 246.89 Tm (Les corrig\351s expliqu\351s) Tj ET
 0.086 0.196 0.310 rg BT /F2 10.00 Tf 1 0 0 1 529.88 246.89 Tm (10) Tj ET
-0.906 0.435 0.318 rg BT /F2 13.00 Tf 1 0 0 1 42.00 191.89 Tm (Capitaine, \340 toi de jouer !) Tj ET
-0.086 0.196 0.310 rg BT /F1 10.00 Tf 1 0 0 1 42.00 165.89 Tm (Chaque formule t'aide \340 r\351soudre une mission pendant ton voyage. Lis, calcule, dessine et v\351rifie.) Tj ET
+q 1.000 1.000 1.000 rg 42.00 199.89 511.00 35.00 re f Q
+q 0.843 0.871 0.910 RG 0.50 w 42.00 199.89 511.00 35.00 re S Q
+0.122 0.435 0.545 rg BT /F2 10.00 Tf 1 0 0 1 54.00 211.89 Tm (10) Tj ET
+0.086 0.196 0.310 rg BT /F1 10.00 Tf 1 0 0 1 82.00 211.89 Tm (Annexe \227 Navigation et navire) Tj ET
+0.086 0.196 0.310 rg BT /F2 10.00 Tf 1 0 0 1 529.88 211.89 Tm (11) Tj ET
+q 0.969 0.976 0.988 rg 42.00 164.89 511.00 35.00 re f Q
+q 0.843 0.871 0.910 RG 0.50 w 42.00 164.89 511.00 35.00 re S Q
+0.122 0.435 0.545 rg BT /F2 10.00 Tf 1 0 0 1 54.00 176.89 Tm (11) Tj ET
+0.086 0.196 0.310 rg BT /F1 10.00 Tf 1 0 0 1 82.00 176.89 Tm (Annexe \227 \311quipage, escales et tr\351sors) Tj ET
+0.086 0.196 0.310 rg BT /F2 10.00 Tf 1 0 0 1 529.88 176.89 Tm (12) Tj ET
+0.906 0.435 0.318 rg BT /F2 13.00 Tf 1 0 0 1 42.00 151.89 Tm (Capitaine, \340 toi de jouer !) Tj ET
+0.086 0.196 0.310 rg BT /F1 10.00 Tf 1 0 0 1 42.00 125.89 Tm (Chaque formule t'aide \340 r\351soudre une mission pendant ton voyage. Lis, calcule, dessine et v\351rifie.) Tj ET
 q 0.843 0.871 0.910 RG 0.70 w 42.00 49.89 m 553.00 49.89 l S Q
 0.290 0.333 0.408 rg BT /F1 8.00 Tf 1 0 0 1 42.00 29.89 Tm (Mon petit guide des formules math\351matiques \340 bord) Tj ET
 0.290 0.333 0.408 rg BT /F2 8.00 Tf 1 0 0 1 527.10 29.89 Tm (Page 1) Tj ET
 endstream
 endobj
 5 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 23 0 R /F2 24 0 R /F3 25 0 R >> >> /Contents 6 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 27 0 R /F2 28 0 R /F3 29 0 R >> >> /Contents 6 0 R >>
 endobj
 6 0 obj
 << /Length 5347 >>
@@ -149,7 +159,7 @@ q 0.165 0.616 0.561 RG 1.00 w 42.00 211.89 511.00 62.00 re S Q
 endstream
 endobj
 7 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 23 0 R /F2 24 0 R /F3 25 0 R >> >> /Contents 8 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 27 0 R /F2 28 0 R /F3 29 0 R >> >> /Contents 8 0 R >>
 endobj
 8 0 obj
 << /Length 4001 >>
@@ -201,7 +211,7 @@ q 0.914 0.769 0.416 RG 1.00 w 42.00 197.89 511.00 70.00 re S Q
 endstream
 endobj
 9 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 23 0 R /F2 24 0 R /F3 25 0 R >> >> /Contents 10 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 27 0 R /F2 28 0 R /F3 29 0 R >> >> /Contents 10 0 R >>
 endobj
 10 0 obj
 << /Length 3308 >>
@@ -245,7 +255,7 @@ q 0.914 0.769 0.416 RG 1.00 w 42.00 197.89 511.00 70.00 re S Q
 endstream
 endobj
 11 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 23 0 R /F2 24 0 R /F3 25 0 R >> >> /Contents 12 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 27 0 R /F2 28 0 R /F3 29 0 R >> >> /Contents 12 0 R >>
 endobj
 12 0 obj
 << /Length 3821 >>
@@ -297,7 +307,7 @@ q 0.914 0.769 0.416 RG 1.00 w 42.00 173.89 511.00 70.00 re S Q
 endstream
 endobj
 13 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 23 0 R /F2 24 0 R /F3 25 0 R >> >> /Contents 14 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 27 0 R /F2 28 0 R /F3 29 0 R >> >> /Contents 14 0 R >>
 endobj
 14 0 obj
 << /Length 3469 >>
@@ -342,7 +352,7 @@ q 0.914 0.769 0.416 RG 1.00 w 42.00 167.89 511.00 70.00 re S Q
 endstream
 endobj
 15 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 23 0 R /F2 24 0 R /F3 25 0 R >> >> /Contents 16 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 27 0 R /F2 28 0 R /F3 29 0 R >> >> /Contents 16 0 R >>
 endobj
 16 0 obj
 << /Length 5948 >>
@@ -396,7 +406,7 @@ q 0.914 0.769 0.416 RG 1.00 w 42.00 187.89 511.00 70.00 re S Q
 endstream
 endobj
 17 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 23 0 R /F2 24 0 R /F3 25 0 R >> >> /Contents 18 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 27 0 R /F2 28 0 R /F3 29 0 R >> >> /Contents 18 0 R >>
 endobj
 18 0 obj
 << /Length 5880 >>
@@ -449,7 +459,7 @@ q 0.914 0.769 0.416 RG 1.00 w 42.00 187.89 511.00 70.00 re S Q
 endstream
 endobj
 19 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 23 0 R /F2 24 0 R /F3 25 0 R >> >> /Contents 20 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 27 0 R /F2 28 0 R /F3 29 0 R >> >> /Contents 20 0 R >>
 endobj
 20 0 obj
 << /Length 4435 >>
@@ -500,10 +510,10 @@ q 0.914 0.769 0.416 RG 1.00 w 42.00 101.89 511.00 116.00 re S Q
 endstream
 endobj
 21 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 23 0 R /F2 24 0 R /F3 25 0 R >> >> /Contents 22 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 27 0 R /F2 28 0 R /F3 29 0 R >> >> /Contents 22 0 R >>
 endobj
 22 0 obj
-<< /Length 3983 >>
+<< /Length 4091 >>
 stream
 0.165 0.616 0.561 rg BT /F2 8.00 Tf 1 0 0 1 42.00 811.89 Tm (LE JOURNAL DU CAPITAINE) Tj ET
 0.086 0.196 0.310 rg BT /F2 20.00 Tf 1 0 0 1 42.00 773.89 Tm (9. Les corrig\351s expliqu\351s) Tj ET
@@ -541,53 +551,158 @@ q 0.122 0.435 0.545 RG 1.00 w 42.00 185.89 511.00 74.00 re S Q
 0.086 0.196 0.310 rg BT /F1 9.20 Tf 1 0 0 1 54.00 238.89 Tm (\300 retenir : une formule n'est pas une formule magique. C'est un raccourci qui r\351sume une m\351thode. Si tu comprends ce) Tj ET
 0.086 0.196 0.310 rg BT /F1 9.20 Tf 1 0 0 1 54.00 226.89 Tm (que repr\351sentent les nombres et les unit\351s, tu peux choisir la bonne formule et v\351rifier ton r\351sultat.) Tj ET
 0.906 0.435 0.318 rg BT /F2 15.00 Tf 1 0 0 1 42.00 159.89 Tm (Bravo !) Tj ET
-0.086 0.196 0.310 rg BT /F1 9.50 Tf 1 0 0 1 42.00 139.89 Tm (Capitaine, tu sais maintenant reconna\356tre six formules utiles \340 bord, plus le volume et les probabilit\351s.) Tj ET
+0.086 0.196 0.310 rg BT /F1 9.50 Tf 1 0 0 1 42.00 139.89 Tm (Capitaine, tu sais maintenant utiliser les formules \340 bord, y compris le volume, le cercle, le partage, la dur\351e, la monnaie) Tj ET
+0.086 0.196 0.310 rg BT /F1 9.50 Tf 1 0 0 1 42.00 127.89 Tm (et les probabilit\351s.) Tj ET
 0.290 0.333 0.408 rg BT /F1 9.00 Tf 1 0 0 1 42.00 105.89 Tm (Nom : _________________________    Date : _________________________) Tj ET
 endstream
 endobj
 23 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 27 0 R /F2 28 0 R /F3 29 0 R >> >> /Contents 24 0 R >>
 endobj
 24 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+<< /Length 4513 >>
+stream
+0.165 0.616 0.561 rg BT /F2 8.00 Tf 1 0 0 1 42.00 811.89 Tm (LE JOURNAL DU CAPITAINE) Tj ET
+0.086 0.196 0.310 rg BT /F2 20.00 Tf 1 0 0 1 42.00 773.89 Tm (10. Annexe \227 Navigation et navire) Tj ET
+q 0.914 0.769 0.416 RG 2.00 w 42.00 753.89 m 553.00 753.89 l S Q
+q 0.843 0.871 0.910 RG 0.70 w 42.00 49.89 m 553.00 49.89 l S Q
+0.290 0.333 0.408 rg BT /F1 8.00 Tf 1 0 0 1 42.00 29.89 Tm (Mon petit guide des formules math\351matiques \340 bord) Tj ET
+0.290 0.333 0.408 rg BT /F2 8.00 Tf 1 0 0 1 522.65 29.89 Tm (Page 11) Tj ET
+0.086 0.196 0.310 rg BT /F1 9.80 Tf 1 0 0 1 42.00 729.89 Tm (Retrouve ici les missions de navigation avec la formule et le r\351sultat \340 bord.) Tj ET
+q 0.969 0.976 0.988 rg 42.00 583.89 511.00 110.00 re f Q
+q 0.843 0.871 0.910 RG 0.80 w 42.00 583.89 511.00 110.00 re S Q
+0.122 0.435 0.545 rg BT /F2 9.20 Tf 1 0 0 1 54.00 676.89 Tm (Bordage du pont \(p\351rim\350tre\)) Tj ET
+0.086 0.196 0.310 rg BT /F2 8.20 Tf 1 0 0 1 54.00 662.89 Tm (P\351rim\350tre = somme des c\364t\351s) Tj ET
+0.086 0.196 0.310 rg BT /F1 8.20 Tf 1 0 0 1 54.00 648.89 Tm (Pont rectangulaire de 12 m sur 4 m : 12 + 4 + 12 + 4 = 32 m de corde de s\351curit\351.) Tj ET
+q 0.969 0.976 0.988 rg 42.00 459.89 511.00 110.00 re f Q
+q 0.843 0.871 0.910 RG 0.80 w 42.00 459.89 511.00 110.00 re S Q
+0.122 0.435 0.545 rg BT /F2 9.20 Tf 1 0 0 1 54.00 552.89 Tm (Cale \340 eau douce \(volume\)) Tj ET
+0.086 0.196 0.310 rg BT /F2 8.20 Tf 1 0 0 1 54.00 538.89 Tm (Volume = longueur \327 largeur \327 hauteur) Tj ET
+0.086 0.196 0.310 rg BT /F1 8.20 Tf 1 0 0 1 54.00 524.89 Tm (R\351servoir de 2 m \327 1 m \327 1 m = 2 m\263. Comme 1 m\263 = 1 000 L, tu as 2 000 litres pour la travers\351e.) Tj ET
+q 0.969 0.976 0.988 rg 42.00 335.89 511.00 110.00 re f Q
+q 0.843 0.871 0.910 RG 0.80 w 42.00 335.89 511.00 110.00 re S Q
+0.122 0.435 0.545 rg BT /F2 9.20 Tf 1 0 0 1 54.00 428.89 Tm (La barre du navire \(cercle\)) Tj ET
+0.086 0.196 0.310 rg BT /F2 8.20 Tf 1 0 0 1 54.00 414.89 Tm (P\351rim\350tre = diam\350tre \327 3,14) Tj ET
+0.086 0.196 0.310 rg BT /F1 8.20 Tf 1 0 0 1 54.00 400.89 Tm (Roue du gouvernail de 1 m de diam\350tre : pour un tour complet, la corde avance de 1 \327 3,14 = 3,14 m.) Tj ET
+q 0.906 0.435 0.318 rg 0.086 0.196 0.310 RG 1.20 w 231.70 214.69 m 353.25 214.69 l 335.70 191.29 l 251.20 191.29 l h B Q
+q 0.914 0.769 0.416 RG 1.30 w 239.50 208.19 m 343.50 208.19 l S Q
+q 0.086 0.196 0.310 RG 1.30 w 290.20 266.69 m 290.20 214.69 l S Q
+q 1.000 1.000 1.000 rg 0.086 0.196 0.310 RG 1.00 w 294.10 261.49 m 294.10 222.49 l 335.70 222.49 l h B Q
+q 0.918 0.953 0.973 rg 0.086 0.196 0.310 RG 1.00 w 286.30 253.69 m 286.30 222.49 l 255.10 222.49 l h B Q
+q 0.914 0.769 0.416 rg 0.086 0.196 0.310 RG 1.00 w 290.20 266.69 m 311.00 261.49 l 290.20 256.29 l h B Q
+q 0.914 0.769 0.416 rg 0.086 0.196 0.310 RG 0.70 w 268.10 201.69 m 268.10 203.13 266.94 204.29 265.50 204.29 c 264.06 204.29 262.90 203.13 262.90 201.69 c 262.90 200.25 264.06 199.09 265.50 199.09 c 266.94 199.09 268.10 200.25 268.10 201.69 c h B Q
+q 0.914 0.769 0.416 rg 0.086 0.196 0.310 RG 0.70 w 292.80 201.69 m 292.80 203.13 291.64 204.29 290.20 204.29 c 288.76 204.29 287.60 203.13 287.60 201.69 c 287.60 200.25 288.76 199.09 290.20 199.09 c 291.64 199.09 292.80 200.25 292.80 201.69 c h B Q
+q 0.914 0.769 0.416 rg 0.086 0.196 0.310 RG 0.70 w 317.50 201.69 m 317.50 203.13 316.34 204.29 314.90 204.29 c 313.46 204.29 312.30 203.13 312.30 201.69 c 312.30 200.25 313.46 199.09 314.90 199.09 c 316.34 199.09 317.50 200.25 317.50 201.69 c h B Q
+q 0.122 0.435 0.545 RG 0.91 w 226.50 184.79 m 231.70 180.89 l 236.90 184.79 l 242.10 180.89 l 247.30 184.79 l 252.50 180.89 l 257.70 184.79 l 262.90 180.89 l 268.10 184.79 l 273.30 180.89 l 278.50 184.79 l 283.70 180.89 l 288.90 184.79 l 294.10 180.89 l 299.30 184.79 l 304.50 180.89 l 309.70 184.79 l 314.90 180.89 l 320.10 184.79 l 325.30 180.89 l 330.50 184.79 l 335.70 180.89 l 340.90 184.79 l 346.10 180.89 l 351.30 184.79 l S Q
+q 0.122 0.435 0.545 RG 0.91 w 226.50 178.29 m 231.70 174.39 l 236.90 178.29 l 242.10 174.39 l 247.30 178.29 l 252.50 174.39 l 257.70 178.29 l 262.90 174.39 l 268.10 178.29 l 273.30 174.39 l 278.50 178.29 l 283.70 174.39 l 288.90 178.29 l 294.10 174.39 l 299.30 178.29 l 304.50 174.39 l 309.70 178.29 l 314.90 174.39 l 320.10 178.29 l 325.30 174.39 l 330.50 178.29 l 335.70 174.39 l 340.90 178.29 l 346.10 174.39 l 351.30 178.29 l S Q
+0.290 0.333 0.408 rg BT /F3 9.00 Tf 1 0 0 1 42.00 111.89 Tm (Mesurer le navire, c'est d\351j\340 comprendre les math\351matiques \340 bord.) Tj ET
+endstream
 endobj
 25 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 27 0 R /F2 28 0 R /F3 29 0 R >> >> /Contents 26 0 R >>
 endobj
 26 0 obj
+<< /Length 4915 >>
+stream
+0.165 0.616 0.561 rg BT /F2 8.00 Tf 1 0 0 1 42.00 811.89 Tm (LE JOURNAL DU CAPITAINE) Tj ET
+0.086 0.196 0.310 rg BT /F2 20.00 Tf 1 0 0 1 42.00 773.89 Tm (11. Annexe \227 \311quipage, escales et tr\351sors) Tj ET
+q 0.914 0.769 0.416 RG 2.00 w 42.00 753.89 m 553.00 753.89 l S Q
+q 0.843 0.871 0.910 RG 0.70 w 42.00 49.89 m 553.00 49.89 l S Q
+0.290 0.333 0.408 rg BT /F1 8.00 Tf 1 0 0 1 42.00 29.89 Tm (Mon petit guide des formules math\351matiques \340 bord) Tj ET
+0.290 0.333 0.408 rg BT /F2 8.00 Tf 1 0 0 1 522.65 29.89 Tm (Page 12) Tj ET
+0.086 0.196 0.310 rg BT /F1 9.80 Tf 1 0 0 1 42.00 729.89 Tm (Retrouve ici les missions de l'\351quipage et des escales, avec la formule et le r\351sultat.) Tj ET
+q 0.969 0.976 0.988 rg 42.00 583.89 249.00 110.00 re f Q
+q 0.843 0.871 0.910 RG 0.80 w 42.00 583.89 249.00 110.00 re S Q
+0.122 0.435 0.545 rg BT /F2 9.20 Tf 1 0 0 1 54.00 676.89 Tm (Rations de biscuits \(r\350gle de trois\)) Tj ET
+0.086 0.196 0.310 rg BT /F2 8.20 Tf 1 0 0 1 54.00 662.89 Tm (Valeur = total \327 nouvelle quantit\351 \367 quantit\351 de base) Tj ET
+0.086 0.196 0.310 rg BT /F1 8.20 Tf 1 0 0 1 54.00 648.89 Tm (Il faut 10 kg pour 5 marins pendant une semaine. Pour 8) Tj ET
+0.086 0.196 0.310 rg BT /F1 8.20 Tf 1 0 0 1 54.00 639.39 Tm (marins : \(10 \327 8\) \367 5 = 16 kg.) Tj ET
+q 0.969 0.976 0.988 rg 303.00 583.89 249.00 110.00 re f Q
+q 0.843 0.871 0.910 RG 0.80 w 303.00 583.89 249.00 110.00 re S Q
+0.122 0.435 0.545 rg BT /F2 9.20 Tf 1 0 0 1 315.00 676.89 Tm (Partage du butin \(division \351quitable\)) Tj ET
+0.086 0.196 0.310 rg BT /F2 8.20 Tf 1 0 0 1 315.00 662.89 Tm (Part = total \367 nombre de personnes) Tj ET
+0.086 0.196 0.310 rg BT /F1 8.20 Tf 1 0 0 1 315.00 648.89 Tm (Coffre de 120 pi\350ces pour 6 membres d'\351quipage, toi compris) Tj ET
+0.086 0.196 0.310 rg BT /F1 8.20 Tf 1 0 0 1 315.00 639.39 Tm (: 120 \367 6 = 20 pi\350ces chacun.) Tj ET
+q 0.969 0.976 0.988 rg 42.00 459.89 249.00 110.00 re f Q
+q 0.843 0.871 0.910 RG 0.80 w 42.00 459.89 249.00 110.00 re S Q
+0.122 0.435 0.545 rg BT /F2 9.20 Tf 1 0 0 1 54.00 552.89 Tm (Tour de garde \(dur\351e \351coul\351e\)) Tj ET
+0.086 0.196 0.310 rg BT /F2 8.20 Tf 1 0 0 1 54.00 538.89 Tm (Dur\351e = heure de fin - heure de d\351but) Tj ET
+0.086 0.196 0.310 rg BT /F1 8.20 Tf 1 0 0 1 54.00 524.89 Tm (La vigie monte \340 14 h 20 et redescend \340 16 h 00 : 1 h 40, soit) Tj ET
+0.086 0.196 0.310 rg BT /F1 8.20 Tf 1 0 0 1 54.00 515.39 Tm (100 minutes.) Tj ET
+q 0.969 0.976 0.988 rg 303.00 459.89 249.00 110.00 re f Q
+q 0.843 0.871 0.910 RG 0.80 w 303.00 459.89 249.00 110.00 re S Q
+0.122 0.435 0.545 rg BT /F2 9.20 Tf 1 0 0 1 315.00 552.89 Tm (Niveau des canons \(moyenne simple\)) Tj ET
+0.086 0.196 0.310 rg BT /F2 8.20 Tf 1 0 0 1 315.00 538.89 Tm (Moyenne = somme des valeurs \367 nombre de valeurs) Tj ET
+0.086 0.196 0.310 rg BT /F1 8.20 Tf 1 0 0 1 315.00 524.89 Tm (Tes 4 canonniers touchent 6, 8, 5 et 9 fois : \(6 + 8 + 5 + 9\) \367) Tj ET
+0.086 0.196 0.310 rg BT /F1 8.20 Tf 1 0 0 1 315.00 515.39 Tm (4 = 7 tirs r\351ussis.) Tj ET
+q 0.969 0.976 0.988 rg 42.00 335.89 249.00 110.00 re f Q
+q 0.843 0.871 0.910 RG 0.80 w 42.00 335.89 249.00 110.00 re S Q
+0.122 0.435 0.545 rg BT /F2 9.20 Tf 1 0 0 1 54.00 428.89 Tm (N\351gociation au port \(pourcentage\)) Tj ET
+0.086 0.196 0.310 rg BT /F2 8.20 Tf 1 0 0 1 54.00 414.89 Tm (R\351duction = prix \327 pourcentage \367 100) Tj ET
+0.086 0.196 0.310 rg BT /F1 8.20 Tf 1 0 0 1 54.00 400.89 Tm (Longue-vue \340 80 pi\350ces avec 25 % de remise : \(80 \327 25\) \367) Tj ET
+0.086 0.196 0.310 rg BT /F1 8.20 Tf 1 0 0 1 54.00 391.39 Tm (100 = 20 pi\350ces ; elle co\373te 60 pi\350ces.) Tj ET
+q 0.969 0.976 0.988 rg 303.00 335.89 249.00 110.00 re f Q
+q 0.843 0.871 0.910 RG 0.80 w 303.00 335.89 249.00 110.00 re S Q
+0.122 0.435 0.545 rg BT /F2 9.20 Tf 1 0 0 1 315.00 428.89 Tm (Achat de provisions \(rendu de monnaie\)) Tj ET
+0.086 0.196 0.310 rg BT /F2 8.20 Tf 1 0 0 1 315.00 414.89 Tm (Monnaie = somme donn\351e - prix total) Tj ET
+0.086 0.196 0.310 rg BT /F1 8.20 Tf 1 0 0 1 315.00 400.89 Tm (Pommes \340 14 et carte \340 23 pi\350ces = 37. Avec un lingot de 50) Tj ET
+0.086 0.196 0.310 rg BT /F1 8.20 Tf 1 0 0 1 315.00 391.39 Tm (pi\350ces : 50 - 37 = 13 pi\350ces rendues.) Tj ET
+q 0.969 0.976 0.988 rg 42.00 211.89 249.00 110.00 re f Q
+q 0.843 0.871 0.910 RG 0.80 w 42.00 211.89 249.00 110.00 re S Q
+0.122 0.435 0.545 rg BT /F2 9.20 Tf 1 0 0 1 54.00 304.89 Tm (M\351t\351o et courants \(probabilit\351s\)) Tj ET
+0.086 0.196 0.310 rg BT /F2 8.20 Tf 1 0 0 1 54.00 290.89 Tm (Chance = cas favorables \367 cas possibles) Tj ET
+0.086 0.196 0.310 rg BT /F1 8.20 Tf 1 0 0 1 54.00 276.89 Tm (D\351 \340 6 faces : sur 1 ou 2, tu vas au Nord. Chance = 2/6 = 1/3,) Tj ET
+0.086 0.196 0.310 rg BT /F1 8.20 Tf 1 0 0 1 54.00 267.39 Tm (soit 1 chance sur 3.) Tj ET
+0.290 0.333 0.408 rg BT /F3 9.00 Tf 1 0 0 1 42.00 111.89 Tm (Partager, calculer et v\351rifier : trois reflexes du bon capitaine.) Tj ET
+endstream
+endobj
+27 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+28 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+29 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+30 0 obj
 << /Title (Mon petit guide des formules math\351matiques \340 bord) /Author (Vibe Code) /Subject (Guide pour capitaine de navire) >>
 endobj
 xref
-0 27
+0 31
 0000000000 65535 f 
 0000000015 00000 n 
 0000000078 00000 n 
-0000000196 00000 n 
-0000000351 00000 n 
-0000007305 00000 n 
-0000007460 00000 n 
-0000012858 00000 n 
-0000013013 00000 n 
-0000017065 00000 n 
-0000017221 00000 n 
-0000020581 00000 n 
-0000020738 00000 n 
-0000024611 00000 n 
-0000024768 00000 n 
-0000028289 00000 n 
-0000028446 00000 n 
-0000034446 00000 n 
-0000034603 00000 n 
-0000040535 00000 n 
-0000040692 00000 n 
-0000045179 00000 n 
-0000045336 00000 n 
-0000049371 00000 n 
-0000049469 00000 n 
-0000049572 00000 n 
-0000049678 00000 n 
+0000000210 00000 n 
+0000000365 00000 n 
+0000008065 00000 n 
+0000008220 00000 n 
+0000013618 00000 n 
+0000013773 00000 n 
+0000017825 00000 n 
+0000017981 00000 n 
+0000021341 00000 n 
+0000021498 00000 n 
+0000025371 00000 n 
+0000025528 00000 n 
+0000029049 00000 n 
+0000029206 00000 n 
+0000035206 00000 n 
+0000035363 00000 n 
+0000041295 00000 n 
+0000041452 00000 n 
+0000045939 00000 n 
+0000046096 00000 n 
+0000050239 00000 n 
+0000050396 00000 n 
+0000054961 00000 n 
+0000055118 00000 n 
+0000060085 00000 n 
+0000060183 00000 n 
+0000060286 00000 n 
+0000060392 00000 n 
 trailer
-<< /Size 27 /Root 1 0 R /Info 26 0 R >>
+<< /Size 31 /Root 1 0 R /Info 30 0 R >>
 startxref
-49827
+60541
 %%EOF
